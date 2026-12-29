@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.13.0](https://github.com/EschatiaLabs/reevesagents/compare/v2.12.1...v2.13.0) (2026-12-29)
+
+
+### Features
+
+* **providers:** add Amp and Auggie as launchable providers ([#774](https://github.com/EschatiaLabs/reevesagents/issues/774)) ([26ce798](https://github.com/EschatiaLabs/reevesagents/commit/26ce798ef6b98c5f266a0e2118bd9c9553dc5291)), closes [#766](https://github.com/EschatiaLabs/reevesagents/issues/766)
+* **tools:** add Firebase CLI to the helper tools ([#781](https://github.com/EschatiaLabs/reevesagents/issues/781)) ([6a31ecf](https://github.com/EschatiaLabs/reevesagents/commit/6a31ecfce524976cde67a5678389d459f1a86830))
+
+
+### Bug Fixes
+
+* **core:** verify qwen startup input before pressing enter ([#773](https://github.com/EschatiaLabs/reevesagents/issues/773)) ([354556d](https://github.com/EschatiaLabs/reevesagents/commit/354556d00db1bb345de8939c072a80e80ca17022))
+* **doctor:** include native Windows in unsupported-platform warning ([#778](https://github.com/EschatiaLabs/reevesagents/issues/778)) ([51993fd](https://github.com/EschatiaLabs/reevesagents/commit/51993fdb80cd04070d96dbf1746c3b71a8750d42)), closes [#777](https://github.com/EschatiaLabs/reevesagents/issues/777)
+* **mcp:** use OpenCode MCP commands without rewriting its config ([#772](https://github.com/EschatiaLabs/reevesagents/issues/772)) ([b9b9936](https://github.com/EschatiaLabs/reevesagents/commit/b9b993652753268914ce014aa2815c92f6b5cc8c))
+* **presets:** resolve and delete presets by stored name ([#768](https://github.com/EschatiaLabs/reevesagents/issues/768)) ([a42ea1a](https://github.com/EschatiaLabs/reevesagents/commit/a42ea1a68e09ff6e6e3cb81c2401aa8d5d01748e))
+* **winmux:** link window at target index and close replaced orphan pane ([#767](https://github.com/EschatiaLabs/reevesagents/issues/767)) ([a3ac4d0](https://github.com/EschatiaLabs/reevesagents/commit/a3ac4d0da8d6d1412e948b2bdaf5050b7038db29))
+* **win:** preserve live runs owned by other MCP sessions ([#780](https://github.com/EschatiaLabs/reevesagents/issues/780)) ([6590dbd](https://github.com/EschatiaLabs/reevesagents/commit/6590dbd6416b88a3238208a644181bbcd3c9abde)), closes [#776](https://github.com/EschatiaLabs/reevesagents/issues/776)
+
 ## [2.12.1](https://github.com/EschatiaLabs/reevesagents/compare/v2.12.0...v2.12.1) (2026-12-27)
 
 
